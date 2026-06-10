@@ -22,8 +22,8 @@ A small Bash script that sets up the **MediaTek MT7921AU (mt7921u)** driver and 
 ```bash
 git clone https://github.com/use3r-riddl3r/AWUS036AXML_setup_script.git
 cd AWUS036AXML_setup_script
-chmod +x install.sh
-./install.sh
+chmod +x AWUS036AXML_setup_script.sh
+./AWUS036AXML_setup_script.sh
 ```
 
 Reboot when prompted, then plug in the adapter and verify:
